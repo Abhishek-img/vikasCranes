@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="80" viewBox="0 0 320 80">
+          <g transform="translate(10, 15)">
+            <rect x="0" y="0" width="50" height="50" rx="14" fill="#e11d48"/>
+            <path d="M15 35 L25 15 L35 35 M20 28 L30 28" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+          </g>
+          <text x="75" y="52" font-family="system-ui, -apple-system, sans-serif" font-weight="900" font-size="30" fill="#0f172a" letter-spacing="1">HAVELLS</text>
+        </svg>

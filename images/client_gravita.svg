@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="80" viewBox="0 0 320 80">
+          <g transform="translate(10, 15)">
+            <rect x="0" y="0" width="50" height="50" rx="14" fill="#059669"/>
+            <path d="M25 12 C16 12 12 20 12 28 C12 37 20 40 28 35 C34 31 38 22 38 14 Z" fill="#ffffff"/>
+            <circle cx="23" cy="25" r="4" fill="#059669"/>
+          </g>
+          <text x="75" y="52" font-family="system-ui, -apple-system, sans-serif" font-weight="900" font-size="30" fill="#0f172a" letter-spacing="1">GRAVITA</text>
+        </svg>

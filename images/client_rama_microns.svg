@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="80" viewBox="0 0 320 80">
+          <g transform="translate(10, 15)">
+            <rect x="0" y="0" width="50" height="50" rx="14" fill="#d97706"/>
+            <path d="M15 37 L15 15 L26 26 L37 15 L37 37" stroke="#ffffff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+          </g>
+          <text x="75" y="42" font-family="system-ui, -apple-system, sans-serif" font-weight="900" font-size="22" fill="#0f172a" letter-spacing="1">RAMA</text>
+          <text x="75" y="60" font-family="system-ui, -apple-system, sans-serif" font-weight="700" font-size="14" fill="#d97706" letter-spacing="2">MICRONS</text>
+        </svg>

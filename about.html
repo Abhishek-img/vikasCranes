@@ -1,0 +1,756 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Vikas Cranes - Heavy Industrial Crane Manufacturer Alwar</title>
+    <meta name="description"
+        content="Learn about Vikas Cranes - Founded in 1980 at Alwar, Rajasthan. Pioneers in manufacturing EOT Cranes, Wire Rope Electric Hoists, Gantry Cranes, and Hydel Project Equipments.">
+    <link rel="canonical" href="https://www.vikascranes.com/about.html">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+
+    <!-- Tailwind CSS (via CDN) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            50: '#fff7ed',
+                            500: '#f97316',
+                            600: '#ea580c',
+                            700: '#c2410c',
+                            dark: '#0b0f17',
+                            slate: '#111827',
+                            card: '#1e293b',
+                            border: '#334155'
+                        }
+                    },
+                    fontFamily: {
+                        heading: ['Outfit', 'sans-serif'],
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- AOS (Animate On Scroll) CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Custom Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-slate-50 text-slate-800 font-sans antialiased">
+
+    <!-- Topbar -->
+    <div class="hidden md:block bg-slate-100 border-b border-slate-200 text-xs py-2 px-4">
+        <div class="max-w-7xl mx-auto flex flex-wrap justify-between items-center gap-2">
+            <div class="flex items-center space-x-6 text-slate-600">
+                <span class="flex items-center gap-2">
+                    <i data-lucide="map-pin" class="w-3.5 h-3.5 text-brand-500"></i>
+                    F-54, M.I. Area, Alwar - 301001, Rajasthan, India
+                </span>
+                <span class="hidden md:flex items-center gap-2">
+                    <i data-lucide="clock" class="w-3.5 h-3.5 text-brand-500"></i>
+                    Established Since 1980 | ISO 9001 Certified Quality
+                </span>
+            </div>
+            <div class="flex items-center space-x-6 text-slate-600">
+                <a href="tel:+919414017326" class="flex items-center gap-1.5 hover:text-brand-500 transition-colors">
+                    <i data-lucide="phone" class="w-3.5 h-3.5 text-brand-500"></i>
+                    +91 9414017326
+                </a>
+                <a href="mailto:info@vikascranes.com"
+                    class="flex items-center gap-1.5 hover:text-brand-500 transition-colors">
+                    <i data-lucide="mail" class="w-3.5 h-3.5 text-brand-500"></i>
+                    info@vikascranes.com
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Navigation Header -->
+    <header
+        class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+
+                <!-- Logo -->
+                <a href="index.html" class="flex items-center group">
+                    <img src="images/vikasCranesLogo.webp" alt="Vikas Cranes Logo"
+                        class="md:h-14 h-12 w-auto object-contain transition-transform group-hover:scale-105">
+                </a>
+
+                <!-- Desktop Navigation Links -->
+                <nav class="hidden lg:flex items-center space-x-8 font-heading font-medium text-sm">
+                    <a href="index.html" class="text-brand-500 py-2">Home</a>
+                    <a href="about.html" class="text-slate-700 hover:text-brand-500 transition-colors py-2">About Us</a>
+
+                    <!-- Products Dropdown -->
+                    <div class="relative group py-2">
+                        <a href="products.html"
+                            class="text-slate-700 group-hover:text-brand-500 transition-colors flex items-center gap-1">
+                            Products
+                            <i data-lucide="chevron-down"
+                                class="w-4 h-4 transition-transform group-hover:rotate-180"></i>
+                        </a>
+                        <div
+                            class="absolute left-0 top-full pt-3 w-64 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50">
+                            <div class="bg-white border border-slate-200 rounded-xl shadow-xl p-2 space-y-1">
+                                <a href="products.html#eot-cranes"
+                                    class="block px-3 py-2.5 rounded-lg text-sm text-slate-700 hover:bg-slate-50 hover:text-brand-500 transition-colors">
+                                    EOT Cranes (Single & Double)
+                                </a>
+                                <a href="products.html#hoists"
+                                    class="block px-3 py-2.5 rounded-lg text-sm text-slate-700 hover:bg-slate-50 hover:text-brand-500 transition-colors">
+                                    Wire Rope Electric Hoists
+                                </a>
+                                <a href="products.html#gantry-cranes"
+                                    class="block px-3 py-2.5 rounded-lg text-sm text-slate-700 hover:bg-slate-50 hover:text-brand-500 transition-colors">
+                                    Gantry & Goliath Cranes
+                                </a>
+                                <a href="products.html#hydel-equipment"
+                                    class="block px-3 py-2.5 rounded-lg text-sm text-slate-700 hover:bg-slate-50 hover:text-brand-500 transition-colors">
+                                    Hydel Project Sluice Gates
+                                </a>
+                                <a href="products.html#goods-elevators"
+                                    class="block px-3 py-2.5 rounded-lg text-sm text-slate-700 hover:bg-slate-50 hover:text-brand-500 transition-colors">
+                                    Industrial Goods Elevators
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="our-clients.html" class="text-slate-700 hover:text-brand-500 transition-colors py-2">Our
+                        Clients</a>
+                    <a href="gallery.html"
+                        class="text-slate-700 hover:text-brand-500 transition-colors py-2">Gallery</a>
+                    <a href="contact.html"
+                        class="text-slate-700 hover:text-brand-500 transition-colors py-2">Contact</a>
+                </nav>
+
+                <!-- Header Actions -->
+                <div class="hidden lg:flex items-center gap-4">
+                    <button onclick="openQuoteModal()"
+                        class="bg-gradient-to-r from-brand-500 to-brand-600 hover:from-brand-600 hover:to-brand-700 text-white font-heading font-semibold px-5 py-2.5 rounded-xl shadow-lg shadow-brand-500/25 flex items-center gap-2 transition-all hover:scale-105 active:scale-95">
+                        <i data-lucide="file-text" class="w-4 h-4"></i> Get a Quote
+                    </button>
+                </div>
+
+                <!-- Mobile Hamburger Button -->
+                <button id="mobileMenuBtn" onclick="toggleMobileMenu()"
+                    class="lg:hidden p-2 text-slate-700 hover:text-brand-500 rounded-lg focus:outline-none">
+                    <i data-lucide="menu" class="w-7 h-7"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Menu Drawer -->
+        <div id="mobileMenu"
+            class="hidden lg:hidden bg-white border-b border-slate-200 shadow-xl px-4 pt-3 pb-6 space-y-3">
+            <a href="index.html" class="block py-2.5 px-4 rounded-lg bg-brand-50 text-brand-500 font-medium">Home</a>
+            <a href="about.html" class="block py-2.5 px-4 rounded-lg text-slate-700 hover:bg-slate-50">About Us</a>
+            <a href="products.html" class="block py-2.5 px-4 rounded-lg text-slate-700 hover:bg-slate-50">Products &
+                Equipment</a>
+            <a href="our-clients.html" class="block py-2.5 px-4 rounded-lg text-slate-700 hover:bg-slate-50">Our
+                Clients</a>
+            <a href="gallery.html" class="block py-2.5 px-4 rounded-lg text-slate-700 hover:bg-slate-50">Media
+                Gallery</a>
+            <a href="contact.html" class="block py-2.5 px-4 rounded-lg text-slate-700 hover:bg-slate-50">Contact Us</a>
+            <div class="pt-2">
+                <button onclick="openQuoteModal()"
+                    class="w-full bg-brand-500 hover:bg-brand-600 text-white font-heading font-semibold py-3 rounded-xl flex items-center justify-center gap-2">
+                    <i data-lucide="file-text" class="w-4 h-4"></i> Request Custom Quote
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Banner -->
+    <section
+        class="py-8 sm:py-10 bg-gradient-to-r from-slate-100 via-slate-50 to-orange-500/10 border-b border-slate-200/80 relative overflow-hidden">
+        <div class="absolute top-0 right-0 w-96 h-96 bg-brand-500/10 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10" data-aos="fade-up">
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+                <div class="max-w-2xl">
+
+                    <h1
+                        class="font-heading font-black text-2xl sm:text-3xl lg:text-4xl text-slate-900 tracking-tight mb-2">
+                        About <span
+                            class="bg-gradient-to-r from-brand-500 to-amber-500 bg-clip-text text-transparent">Vikas
+                            Cranes</span>
+                    </h1>
+                    <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+                        Over four decades of heavy mechanical engineering, precision fabrication, and trusted material
+                        handling solutions.
+                    </p>
+                </div>
+                <div
+                    class="hidden md:flex items-center gap-2 text-xs font-semibold text-slate-500 bg-white/90 backdrop-blur-sm border border-slate-200/80 px-4 py-2 rounded-xl shadow-sm">
+                    <a href="index.html" class="hover:text-brand-500 transition-colors">Home</a>
+                    <i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-400"></i>
+                    <span class="text-brand-600">About Us</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Detailed Company Story -->
+    <section class="overflow-hidden py-12 sm:py-16 bg-white relativ" e>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+
+                <!-- Left Content -->
+                <div class="lg:col-span-6" data-aos="fade-right">
+                    <div
+                        class="inline-flex items-center gap-2 text-brand-600 font-heading font-bold text-xs tracking-widest uppercase mb-2 bg-orange-50 border border-orange-200/60 px-3 py-1 rounded-lg">
+                        <i data-lucide="award" class="w-3.5 h-3.5 text-brand-500"></i> Four Decades of Excellence
+                    </div>
+                    <h2
+                        class="font-heading font-black text-2xl sm:text-3xl lg:text-4xl text-slate-900 tracking-tight mb-4 leading-tight">
+                        Technocrats Driven by <span
+                            class="bg-gradient-to-r from-brand-500 to-amber-500 bg-clip-text text-transparent">Quality &
+                            Precision</span>
+                    </h2>
+                    <p class="text-slate-700 text-sm sm:text-base leading-relaxed mb-4">
+                        Established in <strong class="text-slate-900 font-bold">1980</strong>, <strong
+                            class="text-slate-900 font-bold">Vikas Cranes</strong> was founded by a team of visionary
+                        technocrats in Alwar, Rajasthan. We specialize in designing and manufacturing heavy-duty
+                        Overhead EOT Cranes, Electric Wire Rope Hoists, Gantry Cranes, and Hydro-mechanical Dam Gates.
+                    </p>
+                    <p class="text-slate-600 text-xs sm:text-sm leading-relaxed mb-6">
+                        Our Matsya Industrial Area facility spans expansive heavy fabrication bays equipped with
+                        automated plate shearing, hydraulic press brake machinery, stress relieving gantries, and a
+                        dedicated 125% load testing rig.
+                    </p>
+
+                    <!-- Feature Highlights Pills -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-6">
+                        <div class="flex items-center gap-2.5 p-2.5 rounded-xl bg-slate-50 border border-slate-200/80">
+                            <div
+                                class="w-8 h-8 rounded-lg bg-orange-100 text-brand-600 flex items-center justify-center shrink-0">
+                                <i data-lucide="check-circle-2" class="w-4 h-4"></i>
+                            </div>
+                            <span class="text-xs font-semibold text-slate-800">ISO 9001:2015 Certified</span>
+                        </div>
+                        <div class="flex items-center gap-2.5 p-2.5 rounded-xl bg-slate-50 border border-slate-200/80">
+                            <div
+                                class="w-8 h-8 rounded-lg bg-orange-100 text-brand-600 flex items-center justify-center shrink-0">
+                                <i data-lucide="check-circle-2" class="w-4 h-4"></i>
+                            </div>
+                            <span class="text-xs font-semibold text-slate-800">500+ Heavy Crane Deployments</span>
+                        </div>
+                        <div class="flex items-center gap-2.5 p-2.5 rounded-xl bg-slate-50 border border-slate-200/80">
+                            <div
+                                class="w-8 h-8 rounded-lg bg-orange-100 text-brand-600 flex items-center justify-center shrink-0">
+                                <i data-lucide="check-circle-2" class="w-4 h-4"></i>
+                            </div>
+                            <span class="text-xs font-semibold text-slate-800">Strict Non-Destructive Testing</span>
+                        </div>
+                        <div class="flex items-center gap-2.5 p-2.5 rounded-xl bg-slate-50 border border-slate-200/80">
+                            <div
+                                class="w-8 h-8 rounded-lg bg-orange-100 text-brand-600 flex items-center justify-center shrink-0">
+                                <i data-lucide="check-circle-2" class="w-4 h-4"></i>
+                            </div>
+                            <span class="text-xs font-semibold text-slate-800">Pan-India Industrial Service</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Visual with Floating Overlay Badges -->
+                <div class="lg:col-span-6 relative" data-aos="fade-left">
+                    <div
+                        class="relative rounded-3xl overflow-hidden border border-slate-200 shadow-xl bg-slate-100 group">
+                        <img src="images/about_factory_works.jpg" alt="Vikas Cranes Manufacturing Facility Alwar"
+                            class="w-full h-[380px] sm:h-[440px] object-cover group-hover:scale-105 transition-transform duration-700">
+
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-slate-950/70 via-slate-950/20 to-transparent">
+                        </div>
+
+                        <!-- Floating Stat Badge 1 -->
+                        <div
+                            class="absolute top-4 left-4 bg-white/95 backdrop-blur-md border border-slate-200 rounded-2xl p-3 shadow-lg flex items-center gap-3">
+                            <div
+                                class="w-10 h-10 rounded-xl bg-brand-500 text-white flex items-center justify-center font-heading font-black text-sm shadow-md shadow-brand-500/30">
+                                40+
+                            </div>
+                            <div>
+                                <div class="text-[11px] font-bold text-slate-900 uppercase">Years Legacy</div>
+                                <div class="text-[10px] text-slate-500">Since 1980 in Alwar</div>
+                            </div>
+                        </div>
+
+                        <!-- Floating Badge 2 Bottom -->
+                        <div
+                            class="absolute bottom-4 left-4 right-4 bg-white/95 backdrop-blur-md border border-slate-200/90 rounded-2xl p-4 shadow-xl flex items-center justify-between">
+                            <div class="flex items-center gap-3">
+                                <div
+                                    class="w-10 h-10 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center">
+                                    <i data-lucide="factory" class="w-5 h-5"></i>
+                                </div>
+                                <div>
+                                    <div class="text-xs font-bold text-slate-900">Matsya Industrial Area Facility</div>
+                                    <div class="text-[11px] text-slate-500">Alwar - 301001, Rajasthan, India</div>
+                                </div>
+                            </div>
+                            <span
+                                class="hidden sm:inline-flex items-center gap-1 text-xs font-bold text-brand-600 bg-brand-50 px-3 py-1.5 rounded-xl border border-brand-200">
+                                <i data-lucide="map-pin" class="w-3.5 h-3.5"></i> Factory
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission, Vision & Quality Policy Cards -->
+    <section class="overflow-hidden py-12 sm:py-16 bg-slate-50 relative border-y border-slate-200/70">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-10" data-aos="fade-up">
+                <span
+                    class="text-brand-600 font-heading font-bold text-xs tracking-widest uppercase mb-1 block">Foundational
+                    Pillars</span>
+                <h2 class="font-heading font-black text-2xl sm:text-3xl text-slate-900 tracking-tight mb-2">
+                    Our Mission, Vision & Quality Philosophy
+                </h2>
+                <p class="text-slate-600 text-sm">
+                    Guiding principles behind every crane design, fabrication weld, and site installation.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+                <!-- Mission Card -->
+                <div class="bg-white rounded-2xl p-6 sm:p-7 border border-slate-200 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 relative overflow-hidden group"
+                    data-aos="fade-up" data-aos-delay="100">
+                    <div class="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-brand-500 to-amber-500"></div>
+                    <div class="flex items-center justify-between mb-5">
+                        <div
+                            class="w-12 h-12 rounded-xl bg-orange-50 border border-orange-200/80 text-brand-600 flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+                            <i data-lucide="target" class="w-6 h-6"></i>
+                        </div>
+                        <span
+                            class="text-2xl font-black text-slate-200 group-hover:text-brand-500/20 transition-colors">01</span>
+                    </div>
+                    <h3 class="font-heading font-bold text-lg text-slate-900 mb-2">Our Mission</h3>
+                    <p class="text-slate-600 text-xs sm:text-sm leading-relaxed">
+                        To manufacture heavy lifting equipment meeting international safety standards, optimizing client
+                        productivity, and providing zero-defect engineering reliability.
+                    </p>
+                </div>
+
+                <!-- Vision Card -->
+                <div class="bg-white rounded-2xl p-6 sm:p-7 border border-slate-200 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 relative overflow-hidden group"
+                    data-aos="fade-up" data-aos-delay="200">
+                    <div class="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-amber-500 to-brand-500"></div>
+                    <div class="flex items-center justify-between mb-5">
+                        <div
+                            class="w-12 h-12 rounded-xl bg-amber-50 border border-amber-200/80 text-amber-600 flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+                            <i data-lucide="eye" class="w-6 h-6"></i>
+                        </div>
+                        <span
+                            class="text-2xl font-black text-slate-200 group-hover:text-amber-500/20 transition-colors">02</span>
+                    </div>
+                    <h3 class="font-heading font-bold text-lg text-slate-900 mb-2">Our Vision</h3>
+                    <p class="text-slate-600 text-xs sm:text-sm leading-relaxed">
+                        To remain India's most dependable manufacturer of custom material handling machinery and
+                        hydro-mechanical equipment for power dams and heavy plants.
+                    </p>
+                </div>
+
+                <!-- Quality Card -->
+                <div class="bg-white rounded-2xl p-6 sm:p-7 border border-slate-200 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 relative overflow-hidden group"
+                    data-aos="fade-up" data-aos-delay="300">
+                    <div class="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-brand-600 to-orange-400">
+                    </div>
+                    <div class="flex items-center justify-between mb-5">
+                        <div
+                            class="w-12 h-12 rounded-xl bg-orange-50 border border-orange-200/80 text-brand-600 flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+                            <i data-lucide="award" class="w-6 h-6"></i>
+                        </div>
+                        <span
+                            class="text-2xl font-black text-slate-200 group-hover:text-brand-500/20 transition-colors">03</span>
+                    </div>
+                    <h3 class="font-heading font-bold text-lg text-slate-900 mb-2">Quality Policy</h3>
+                    <p class="text-slate-600 text-xs sm:text-sm leading-relaxed">
+                        Strict compliance with IS: 3177, IS: 807, and ISO 9001 guidelines. Raw steel, gearboxes, and
+                        electrical components undergo 100% NDT inspection prior to assembly.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Manufacturing Infrastructure Showcase -->
+    <section class="overflow-hidden py-12 sm:py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-10" data-aos="fade-up">
+                <span class="text-brand-600 font-heading font-bold text-xs tracking-widest uppercase mb-1 block">Factory
+                    & Infrastructure</span>
+                <h2 class="font-heading font-black text-2xl sm:text-3xl text-slate-900 tracking-tight mb-2">
+                    State-of-the-Art Manufacturing Facility
+                </h2>
+                <p class="text-slate-600 text-sm">
+                    Equipped with advanced machining tools, automated welding gantries, and heavy-load testing rigs in
+                    Alwar.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+
+                <!-- Card 1 -->
+                <div class="bg-slate-50 rounded-2xl border border-slate-200/80 shadow-sm overflow-hidden hover:shadow-lg hover:border-brand-300 transition-all duration-300 flex flex-col group"
+                    data-aos="fade-up" data-aos-delay="100">
+                    <div class="h-36 overflow-hidden relative bg-slate-200">
+                        <img src="images/about_factory_works.jpg" alt="Alwar Machine Shop"
+                            class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-950/60 to-transparent"></div>
+                        <span
+                            class="absolute bottom-2.5 left-3 text-[10px] font-bold text-white uppercase tracking-wider bg-black/40 backdrop-blur-sm px-2 py-0.5 rounded-md border border-white/20">
+                            Machine Shop
+                        </span>
+                    </div>
+                    <div class="p-5 flex-1 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center gap-2 mb-2">
+                                <div
+                                    class="w-7 h-7 rounded-lg bg-orange-100 text-brand-600 flex items-center justify-center shrink-0">
+                                    <i data-lucide="building" class="w-4 h-4"></i>
+                                </div>
+                                <h4 class="font-heading font-bold text-base text-slate-900">Alwar Machine Shop</h4>
+                            </div>
+                            <p class="text-slate-600 text-xs leading-relaxed mb-3">
+                                Heavy lathe machines, precision gear shapers, and horizontal boring mills located in
+                                M.I. Area Alwar.
+                            </p>
+                        </div>
+                        <span class="text-[11px] font-semibold text-brand-600 flex items-center gap-1">
+                            <i data-lucide="check" class="w-3.5 h-3.5 text-brand-500"></i> CNC & Heavy Lathes
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="bg-slate-50 rounded-2xl border border-slate-200/80 shadow-sm overflow-hidden hover:shadow-lg hover:border-brand-300 transition-all duration-300 flex flex-col group"
+                    data-aos="fade-up" data-aos-delay="200">
+                    <div class="h-36 overflow-hidden relative bg-slate-200">
+                        <img src="images/product_eot_crane_3d.jpg" alt="Automated Welding Bay"
+                            class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-950/60 to-transparent"></div>
+                        <span
+                            class="absolute bottom-2.5 left-3 text-[10px] font-bold text-white uppercase tracking-wider bg-black/40 backdrop-blur-sm px-2 py-0.5 rounded-md border border-white/20">
+                            Welding Bay
+                        </span>
+                    </div>
+                    <div class="p-5 flex-1 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center gap-2 mb-2">
+                                <div
+                                    class="w-7 h-7 rounded-lg bg-orange-100 text-brand-600 flex items-center justify-center shrink-0">
+                                    <i data-lucide="flame" class="w-4 h-4"></i>
+                                </div>
+                                <h4 class="font-heading font-bold text-base text-slate-900">Automated Welding Bay</h4>
+                            </div>
+                            <p class="text-slate-600 text-xs leading-relaxed mb-3">
+                                Submerged Arc Welding (SAW) and MIG welding gantries for defect-free box girder
+                                fabrication.
+                            </p>
+                        </div>
+                        <span class="text-[11px] font-semibold text-brand-600 flex items-center gap-1">
+                            <i data-lucide="check" class="w-3.5 h-3.5 text-brand-500"></i> SAW & MIG Weld Gantries
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="bg-slate-50 rounded-2xl border border-slate-200/80 shadow-sm overflow-hidden hover:shadow-lg hover:border-brand-300 transition-all duration-300 flex flex-col group"
+                    data-aos="fade-up" data-aos-delay="300">
+                    <div class="h-36 overflow-hidden relative bg-slate-200">
+                        <img src="images/hero_hydel_hoist_3d.jpg" alt="Testing Gantry Bed"
+                            class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-950/60 to-transparent"></div>
+                        <span
+                            class="absolute bottom-2.5 left-3 text-[10px] font-bold text-white uppercase tracking-wider bg-black/40 backdrop-blur-sm px-2 py-0.5 rounded-md border border-white/20">
+                            Load Testing
+                        </span>
+                    </div>
+                    <div class="p-5 flex-1 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center gap-2 mb-2">
+                                <div
+                                    class="w-7 h-7 rounded-lg bg-orange-100 text-brand-600 flex items-center justify-center shrink-0">
+                                    <i data-lucide="shield-check" class="w-4 h-4"></i>
+                                </div>
+                                <h4 class="font-heading font-bold text-base text-slate-900">Testing Gantry Bed</h4>
+                            </div>
+                            <p class="text-slate-600 text-xs leading-relaxed mb-3">
+                                In-house 125% proof load testing rig for evaluating hoisting deflection and safety brake
+                                holding.
+                            </p>
+                        </div>
+                        <span class="text-[11px] font-semibold text-brand-600 flex items-center gap-1">
+                            <i data-lucide="check" class="w-3.5 h-3.5 text-brand-500"></i> 125% Proof Load Rig
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="bg-slate-50 rounded-2xl border border-slate-200/80 shadow-sm overflow-hidden hover:shadow-lg hover:border-brand-300 transition-all duration-300 flex flex-col group"
+                    data-aos="fade-up" data-aos-delay="400">
+                    <div class="h-36 overflow-hidden relative bg-slate-200">
+                        <img src="images/product_gantry_crane_3d.jpg" alt="Dispatch & Logistics"
+                            class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-950/60 to-transparent"></div>
+                        <span
+                            class="absolute bottom-2.5 left-3 text-[10px] font-bold text-white uppercase tracking-wider bg-black/40 backdrop-blur-sm px-2 py-0.5 rounded-md border border-white/20">
+                            Logistics
+                        </span>
+                    </div>
+                    <div class="p-5 flex-1 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center gap-2 mb-2">
+                                <div
+                                    class="w-7 h-7 rounded-lg bg-orange-100 text-brand-600 flex items-center justify-center shrink-0">
+                                    <i data-lucide="truck" class="w-4 h-4"></i>
+                                </div>
+                                <h4 class="font-heading font-bold text-base text-slate-900">Dispatch & Logistics</h4>
+                            </div>
+                            <p class="text-slate-600 text-xs leading-relaxed mb-3">
+                                Dedicated heavy logistics team capable of transporting long-span crane girders safely
+                                across India.
+                            </p>
+                        </div>
+                        <span class="text-[11px] font-semibold text-brand-600 flex items-center gap-1">
+                            <i data-lucide="check" class="w-3.5 h-3.5 text-brand-500"></i> Pan-India Transport
+                        </span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action Banner -->
+    <section class="overflow-hidden py-12 sm:py-16 bg-slate-900 text-white relative overflow-hidden">
+        <!-- Orange Glow Backdrop -->
+        <div class="absolute -right-20 -bottom-20 w-96 h-96 bg-brand-500/20 rounded-full blur-3xl pointer-events-none">
+        </div>
+        <div class="absolute -left-20 -top-20 w-96 h-96 bg-amber-500/15 rounded-full blur-3xl pointer-events-none">
+        </div>
+
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center" data-aos="zoom-in">
+            <span
+                class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-white/20 text-brand-400 text-xs font-bold uppercase tracking-wider mb-4">
+                <i data-lucide="wrench" class="w-3.5 h-3.5 text-brand-400"></i> Engineering Consultation
+            </span>
+            <h2 class="font-heading font-black text-2xl sm:text-3xl lg:text-4xl text-white tracking-tight mb-4">
+                Need a Custom Heavy Crane Solution for Your Facility?
+            </h2>
+            <p class="text-slate-300 text-sm sm:text-base max-w-2xl mx-auto mb-8 leading-relaxed">
+                Consult with our senior crane design engineers to analyze load requirements, span dimensions, and duty
+                classes for your workshop or hydel site.
+            </p>
+            <div class="flex flex-wrap justify-center items-center gap-4">
+                <button onclick="openQuoteModal()"
+                    class="bg-gradient-to-r from-brand-500 to-brand-600 hover:from-brand-600 hover:to-brand-700 text-white font-heading font-bold px-7 py-3 rounded-xl shadow-lg shadow-brand-500/30 transition-all flex items-center gap-2">
+                    <i data-lucide="file-text" class="w-4 h-4"></i> Request Technical Proposal
+                </button>
+                <a href="contact.html"
+                    class="bg-white/10 hover:bg-white/20 text-white border border-white/20 font-heading font-semibold px-6 py-3 rounded-xl backdrop-blur-sm transition-all flex items-center gap-2">
+                    <i data-lucide="phone-call" class="w-4 h-4 text-brand-400"></i> Contact Sales Team
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 14: FOOTER -->
+    <footer class="bg-slate-100 text-slate-600 border-t border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-14 pb-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+
+                <!-- Col 1: About -->
+                <div>
+                    <a href="index.html" class="inline-block mb-2">
+                        <img src="images/vikasCranesLogo.webp" alt="Vikas Cranes Logo"
+                            class="md:h-20 h-16 w-auto object-contain">
+                    </a>
+                    <p class="text-sm leading-relaxed text-slate-600 mb-6">
+                        Premier manufacturer of EOT Cranes, Wire Rope Electric Hoists, Gantry Cranes & Hydel Project
+                        Equipments established in 1980 at Alwar, Rajasthan.
+                    </p>
+                    <div class="flex space-x-3">
+                        <a href="#" aria-label="Facebook"
+                            class="w-9 h-9 rounded-lg bg-white border border-slate-200 flex items-center justify-center text-slate-600 hover:text-brand-600 hover:border-brand-500 shadow-sm transition-colors">
+                            <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
+                                <path
+                                    d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="LinkedIn"
+                            class="w-9 h-9 rounded-lg bg-white border border-slate-200 flex items-center justify-center text-slate-600 hover:text-brand-600 hover:border-brand-500 shadow-sm transition-colors">
+                            <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
+                                <path
+                                    d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="Twitter X"
+                            class="w-9 h-9 rounded-lg bg-white border border-slate-200 flex items-center justify-center text-slate-600 hover:text-brand-600 hover:border-brand-500 shadow-sm transition-colors">
+                            <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
+                                <path
+                                    d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="YouTube"
+                            class="w-9 h-9 rounded-lg bg-white border border-slate-200 flex items-center justify-center text-slate-600 hover:text-brand-600 hover:border-brand-500 shadow-sm transition-colors">
+                            <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
+                                <path
+                                    d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Col 2: Quick Links -->
+                <div>
+                    <h3 class="font-heading font-bold text-slate-900 text-base uppercase tracking-wider mb-6">Quick
+                        Navigation</h3>
+                    <ul class="space-y-3 text-sm">
+                        <li><a href="index.html"
+                                class="hover:text-brand-600 transition-colors flex items-center gap-2"><i
+                                    data-lucide="chevron-right" class="w-3.5 h-3.5 text-brand-500"></i> Home</a></li>
+                        <li><a href="about.html"
+                                class="hover:text-brand-600 transition-colors flex items-center gap-2"><i
+                                    data-lucide="chevron-right" class="w-3.5 h-3.5 text-brand-500"></i> About Us</a>
+                        </li>
+                        <li><a href="products.html"
+                                class="hover:text-brand-600 transition-colors flex items-center gap-2"><i
+                                    data-lucide="chevron-right" class="w-3.5 h-3.5 text-brand-500"></i> Products &
+                                Equipment</a></li>
+                        <li><a href="our-clients.html"
+                                class="hover:text-brand-600 transition-colors flex items-center gap-2"><i
+                                    data-lucide="chevron-right" class="w-3.5 h-3.5 text-brand-500"></i> Our Clients</a>
+                        </li>
+                        <li><a href="gallery.html"
+                                class="hover:text-brand-600 transition-colors flex items-center gap-2"><i
+                                    data-lucide="chevron-right" class="w-3.5 h-3.5 text-brand-500"></i> Media
+                                Gallery</a></li>
+                        <li><a href="contact.html"
+                                class="hover:text-brand-600 transition-colors flex items-center gap-2"><i
+                                    data-lucide="chevron-right" class="w-3.5 h-3.5 text-brand-500"></i> Contact Us</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Col 3: Product Portfolio -->
+                <div>
+                    <h3 class="font-heading font-bold text-slate-900 text-base uppercase tracking-wider mb-6">Our
+                        Products
+                    </h3>
+                    <ul class="space-y-3 text-sm">
+                        <li><a href="products.html#eot-cranes"
+                                class="hover:text-brand-600 transition-colors flex items-center gap-2"><i
+                                    data-lucide="chevron-right" class="w-3.5 h-3.5 text-brand-500"></i> EOT Cranes
+                                (Single & Double Girder)</a></li>
+                        <li><a href="products.html#hoists"
+                                class="hover:text-brand-600 transition-colors flex items-center gap-2"><i
+                                    data-lucide="chevron-right" class="w-3.5 h-3.5 text-brand-500"></i> Wire Rope
+                                Electric Hoists</a></li>
+                        <li><a href="products.html#gantry-cranes"
+                                class="hover:text-brand-600 transition-colors flex items-center gap-2"><i
+                                    data-lucide="chevron-right" class="w-3.5 h-3.5 text-brand-500"></i> Gantry
+                                & Goliath Cranes</a></li>
+                        <li><a href="products.html#hydel-equipment"
+                                class="hover:text-brand-600 transition-colors flex items-center gap-2"><i
+                                    data-lucide="chevron-right" class="w-3.5 h-3.5 text-brand-500"></i> Rope
+                                Drum Hoists & Sluice Gates</a></li>
+                        <li><a href="products.html#jib-cranes"
+                                class="hover:text-brand-600 transition-colors flex items-center gap-2"><i
+                                    data-lucide="chevron-right" class="w-3.5 h-3.5 text-brand-500"></i> Pillar &
+                                Wall Mounted Jib Cranes</a></li>
+                        <li><a href="products.html#goods-elevators"
+                                class="hover:text-brand-600 transition-colors flex items-center gap-2"><i
+                                    data-lucide="chevron-right" class="w-3.5 h-3.5 text-brand-500"></i> Industrial Goods
+                                Elevators</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 4: Contact Info -->
+                <div>
+                    <h3 class="font-heading font-bold text-slate-900 text-base uppercase tracking-wider mb-6">Head
+                        Office &
+                        Works</h3>
+                    <ul class="space-y-4 text-sm">
+                        <li class="flex items-start gap-3">
+                            <i data-lucide="map-pin" class="w-5 h-5 text-brand-500 shrink-0 mt-0.5"></i>
+                            <span>F-54, Matsya Industrial Area (M.I. Area), Alwar - 301001, Rajasthan, India</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i data-lucide="phone" class="w-5 h-5 text-brand-500 shrink-0"></i>
+                            <span>+91 9414017326 / +91 9214680006</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i data-lucide="phone-call" class="w-5 h-5 text-brand-500 shrink-0"></i>
+                            <span>Landline: 0144-2881245</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i data-lucide="mail" class="w-5 h-5 text-brand-500 shrink-0"></i>
+                            <a href="mailto:info@vikascranes.com" class="hover:text-brand-600">info@vikascranes.com</a>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <div
+                class="border-t border-slate-200 pt-8 flex flex-col md:flex-row items-center justify-between gap-4 text-xs">
+                <p>&copy; 1980 - 2026 Vikas Cranes. All Rights Reserved.</p>
+                <p class="text-slate-500">Designed with modern industrial engineering standards & ISO quality protocols.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Quote Modal -->
+    <div id="quoteModal"
+        class="fixed inset-0 z-50 hidden bg-slate-900/40 backdrop-blur-md flex items-center justify-center p-4">
+        <div class="bg-white border border-slate-200 shadow-2xl rounded-3xl max-w-lg w-full p-6 relative">
+            <button onclick="closeQuoteModal()" class="absolute top-6 right-6 text-slate-400 hover:text-slate-700 p-2">
+                <i data-lucide="x" class="w-6 h-6"></i>
+            </button>
+            <h3 class="font-heading font-bold text-xl text-slate-900 mb-4">Request Custom Quote</h3>
+            <form onsubmit="handleQuoteSubmit(event)" class="space-y-4">
+                <input type="text" required placeholder="Your Name"
+                    class="w-full bg-slate-50 border border-slate-300 rounded-xl px-4 py-3 text-sm text-slate-900 placeholder:text-slate-400 focus:bg-white focus:border-brand-500 outline-none">
+                <input type="tel" required placeholder="Phone Number"
+                    class="w-full bg-slate-50 border border-slate-300 rounded-xl px-4 py-3 text-sm text-slate-900 placeholder:text-slate-400 focus:bg-white focus:border-brand-500 outline-none">
+                <textarea rows="3" placeholder="Equipment Details..."
+                    class="w-full bg-slate-50 border border-slate-300 rounded-xl px-4 py-3 text-sm text-slate-900 placeholder:text-slate-400 focus:bg-white focus:border-brand-500 outline-none"></textarea>
+                <button type="submit"
+                    class="w-full bg-gradient-to-r from-brand-500 to-brand-600 hover:from-brand-600 hover:to-brand-700 text-white font-heading font-semibold py-3 rounded-xl shadow-lg shadow-brand-500/25">Submit
+                    Request</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="80" viewBox="0 0 320 80">
+          <g transform="translate(10, 15)">
+            <rect x="0" y="0" width="50" height="50" rx="14" fill="#2563eb"/>
+            <circle cx="25" cy="25" r="14" stroke="#ffffff" stroke-width="5" fill="none"/>
+            <path d="M25 11 L25 17 M25 33 L25 39 M11 25 L17 25 M33 25 L39 25" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/>
+          </g>
+          <text x="75" y="52" font-family="system-ui, -apple-system, sans-serif" font-weight="900" font-size="30" fill="#0f172a" letter-spacing="1.5">CIMMCO</text>
+        </svg>
